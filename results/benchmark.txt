@@ -1,0 +1,14 @@
+Environment: Windows, CPU inference
+Model: YOLOv5 Nano (Ultralytics)
+Precision: FP16
+Platform: Windows, CPU inference
+
+
+Observed Results:
+Latency: ~2000 ms (CPU + AutoShape overhead)
+Memory: ~14 MB
+
+Notes:
+Latency dominated by CPU execution and framework overhead.
+On DSP/accelerated hardware, expected latency and power would be significantly lower.
+Focus was on profiling, memory footprint, and system stability.
